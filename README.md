@@ -93,7 +93,7 @@
 ### 打包
 
 ```bat
-build-exe.bat               :: 打包后端 CClear-backend.exe（单文件）
+python -m PyInstaller --noconfirm --clean CClear.spec   :: 打包后端 CClear-backend.exe（单文件）
 build-electron.bat          :: 打包 Electron 安装包 CClear-Setup-*.exe
 ```
 
@@ -152,8 +152,7 @@ CClear/
 │   ├── package.json
 │   └── selftest.js
 ├── tests/                  冒烟测试、API 测试、单元测试
-├── build-exe.bat           打包后端脚本
-└── build-electron.bat      打包 Electron 安装包脚本
+└── build-electron.bat      打包 Electron 安装包脚本（含后端 PyInstaller）
 ```
 
 ---
